@@ -1,0 +1,34 @@
+{
+  "name": "@televishon/opencode-conemu-plugin",
+  "description": "OpenCode plugin that reports session progress and working directory through ConEmu OSC 9 extensions",
+  "version": "0.1.0",
+  "author": "Martín Aguilar Tello <martoooooo@yahoo.com>",
+  "keywords": [
+    "opencode",
+    "conemu",
+    "windows-terminal",
+    "osc"
+  ],
+  "homepage": "https://github.com/televishon/opencode-conemu-plugin#readme",
+  "repository": "https://github.com/televishon/opencode-conemu-plugin",
+  "bugs": "https://github.com/televishon/opencode-conemu-plugin/issues",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "bun test"
+  },
+  "exports": {
+    "./tui": "./tui.ts"
+  },
+  "files": [
+    "tui.ts",
+    "terminal.ts"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "^2.5.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "@types/node": "latest"
+  }
+}
